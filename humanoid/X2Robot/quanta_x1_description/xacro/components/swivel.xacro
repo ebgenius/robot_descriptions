@@ -14,7 +14,7 @@
 			<origin xyz="${x} ${y} ${z}"/>
 		</joint>
 
-		<link name="${prefix}_swivel_yaw">
+		<link name="${prefix}_swivel_yaw_link">
 			<visual>
 				<geometry>
 					<mesh filename="file://$(find quanta_x1_description)/meshes/base/swivel_yaw.glb"/>
@@ -23,7 +23,7 @@
 		</link>
 		<joint name="${prefix}_swivel_yaw" type="continuous">
 			<parent link="${prefix}_swivel_link"/>
-			<child link="${prefix}_swivel_yaw"/>
+			<child link="${prefix}_swivel_yaw_link"/>
 			<axis xyz="0 0 1"/>
 		</joint>
 
@@ -40,7 +40,7 @@
 			</collision>
 		</link>
 		<joint name="${prefix}_swivel_roller_1" type="continuous">
-			<parent link="${prefix}_swivel_yaw"/>
+			<parent link="${prefix}_swivel_yaw_link"/>
 			<child link="${prefix}_roller_1"/>
 			<axis xyz="0 1 0"/>
 			<origin xyz="0.045295 0.000296 -0.016972"/>
@@ -59,7 +59,7 @@
 			</collision>
 		</link>
 		<joint name="${prefix}_swivel_roller_2" type="continuous">
-			<parent link="${prefix}_swivel_yaw"/>
+			<parent link="${prefix}_swivel_yaw_link"/>
 			<child link="${prefix}_roller_2"/>
 			<axis xyz="0 1 0"/>
 			<origin xyz="0.012295 0.034228 -0.029472"/>
@@ -78,7 +78,7 @@
 			</collision>
 		</link>
 		<joint name="${prefix}_swivel_roller_3" type="continuous">
-			<parent link="${prefix}_swivel_yaw"/>
+			<parent link="${prefix}_swivel_yaw_link"/>
 			<child link="${prefix}_roller_3"/>
 			<axis xyz="0 1 0"/>
 			<origin xyz="0.012295 -0.034572 -0.029472"/>
@@ -97,7 +97,7 @@
 			</collision>
 		</link>
 		<joint name="${prefix}_swivel_roller_4" type="continuous">
-			<parent link="${prefix}_swivel_yaw"/>
+			<parent link="${prefix}_swivel_yaw_link"/>
 			<child link="${prefix}_roller_4"/>
 			<axis xyz="0 1 0"/>
 			<origin xyz="-0.024705 0.000072 -0.039472"/>

@@ -2216,20 +2216,6 @@
   <!--left hand-->
   <link
       name="left_hand_link">
-    <inertial>
-      <origin
-          xyz="-0.0004446960229277 0.00281572153706024 -0.0580782201323042"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2259,20 +2245,6 @@
   </joint>
   <link
       name="left_hand_thumb_bend_link">
-    <inertial>
-      <origin
-          xyz="0.0179386429344406 -0.00293076802887762 0.00225000000000058"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2312,20 +2284,6 @@
   </joint>
   <link
       name="left_hand_thumb_rota_link1">
-    <inertial>
-      <origin
-          xyz="0.0300000050134235 -1.02163902337971E-10 0.000523850476663684"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2365,20 +2323,6 @@
   </joint>
   <link
       name="left_hand_thumb_rota_link2">
-    <inertial>
-      <origin
-          xyz="0.0212369362539032 3.76688634729297E-06 0.000805499878558189"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2418,20 +2362,6 @@
   </joint>
   <link
       name="left_hand_thumb_tip">
-    <inertial>
-      <origin
-          xyz="2.77555756156289E-17 2.18922102668273E-15 -1.17614251671228E-15"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2516,20 +2446,6 @@
   </joint>
   <link
       name="left_hand_index_rota_link2">
-    <inertial>
-      <origin
-          xyz="1.23620880268516E-08 0.000272146436219044 -0.0237372832197695"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2569,20 +2485,6 @@
   </joint>
   <link
       name="left_hand_index_tip">
-    <inertial>
-      <origin
-          xyz="0 8.08381139805192E-16 -2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2614,20 +2516,6 @@
   </joint>
   <link
       name="left_hand_mid_link1">
-    <inertial>
-      <origin
-          xyz="3.9568861513288E-06 0.00162087664547146 -0.0402835815589407"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2667,20 +2555,6 @@
   </joint>
   <link
       name="left_hand_mid_link2">
-    <inertial>
-      <origin
-          xyz="1.23620879635342E-08 0.000272146436218273 -0.0237372832197703"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2720,18 +2594,6 @@
   </joint>
   <link
       name="left_hand_mid_tip">
-    <inertial>
-
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2763,20 +2625,6 @@
   </joint>
   <link
       name="left_hand_ring_link1">
-    <inertial>
-      <origin
-          xyz="3.95688615132186E-06 0.00162087664547159 -0.0402835815589407"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2816,20 +2664,6 @@
   </joint>
   <link
       name="left_hand_ring_link2">
-    <inertial>
-      <origin
-          xyz="1.23620863060059E-08 0.000272146436218248 -0.0237372832197703"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2869,20 +2703,6 @@
   </joint>
   <link
       name="left_hand_ring_tip">
-    <inertial>
-      <origin
-          xyz="-3.46944695195361E-18 1.73472347597681E-18 -2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2914,20 +2734,6 @@
   </joint>
   <link
       name="left_hand_pinky_link1">
-    <inertial>
-      <origin
-          xyz="3.95688615278944E-06 0.0016208766454722 -0.0402835815589405"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -2967,20 +2773,6 @@
   </joint>
   <link
       name="left_hand_pinky_link2">
-    <inertial>
-      <origin
-          xyz="1.23620888803355E-08 0.000272146436219168 -0.0237372832197701"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3020,20 +2812,6 @@
   </joint>
   <link
       name="left_hand_pinky_tip">
-    <inertial>
-      <origin
-          xyz="0 1.73472347597681E-18 -2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3065,20 +2843,6 @@
   </joint>
   <link
       name="left_hand_ee_link">
-    <inertial>
-      <origin
-          xyz="5.06494379885543E-19 -0.0300000000000001 -1.38777878078145E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3112,20 +2876,6 @@
   <!--right hand-->
   <link
       name="right_hand_link">
-    <inertial>
-      <origin
-          xyz="-0.000444704750010933 -0.00281572351045234 -0.0580782368466271"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3155,20 +2905,6 @@
   </joint>
   <link
       name="right_hand_thumb_bend_link">
-    <inertial>
-      <origin
-          xyz="0.0186386429344406 0.00493076802887559 0.00225000000000092"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3208,20 +2944,6 @@
   </joint>
   <link
       name="right_hand_thumb_rota_link1">
-    <inertial>
-      <origin
-          xyz="0.0300000050134138 -1.02162160675601E-10 0.000523830503773276"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3261,20 +2983,6 @@
   </joint>
   <link
       name="right_hand_thumb_rota_link2">
-    <inertial>
-      <origin
-          xyz="0.0212369362539032 3.76688634729991E-06 0.000805499878558092"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3314,20 +3022,6 @@
   </joint>
   <link
       name="right_hand_thumb_rota_tip">
-    <inertial>
-      <origin
-          xyz="2.77555756156289E-17 0 -3.46944695195361E-18"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3359,20 +3053,6 @@
   </joint>
   <link
       name="right_hand_mid_link1">
-    <inertial>
-      <origin
-          xyz="-3.95688615073379E-06 -0.00162087664547151 -0.0402835815589399"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3412,20 +3092,6 @@
   </joint>
   <link
       name="right_hand_mid_link2">
-    <inertial>
-      <origin
-          xyz="-1.23620880346578E-08 -0.000272146436218238 -0.0237372832197695"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3465,20 +3131,6 @@
   </joint>
   <link
       name="right_hand_mid_tip">
-    <inertial>
-      <origin
-          xyz="0 1.56125112837913E-17 2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3510,20 +3162,6 @@
   </joint>
   <link
       name="right_hand_ring_link1">
-    <inertial>
-      <origin
-          xyz="-3.95688615035389E-06 -0.00162087664547155 -0.0402835815589399"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3563,20 +3201,6 @@
   </joint>
   <link
       name="right_hand_ring_link2">
-    <inertial>
-      <origin
-          xyz="-1.23620880268516E-08 -0.00027214643621821 -0.0237372832197696"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3616,20 +3240,6 @@
   </joint>
   <link
       name="right_hand_ring_tip">
-    <inertial>
-      <origin
-          xyz="0 6.93889390390723E-18 -2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3661,20 +3271,6 @@
   </joint>
   <link
       name="right_hand_pinky_link1">
-    <inertial>
-      <origin
-          xyz="-3.95688614933387E-06 -0.00162087664547155 -0.0402835815589385"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3714,20 +3310,6 @@
   </joint>
   <link
       name="right_hand_pinky_link2">
-    <inertial>
-      <origin
-          xyz="-1.23620880337905E-08 -0.000272146436218182 -0.0237372832197692"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3767,20 +3349,6 @@
   </joint>
   <link
       name="right_hand_pinky_tip">
-    <inertial>
-      <origin
-          xyz="-6.93889390390723E-18 -1.04083408558608E-17 -2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3812,20 +3380,6 @@
   </joint>
   <link
       name="right_hand_ee_link">
-    <inertial>
-      <origin
-          xyz="1.17549435082229E-34 0.0300000000000001 -1.38777878078145E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3910,20 +3464,6 @@
   </joint>
   <link
       name="right_hand_index_rota_link2">
-    <inertial>
-      <origin
-          xyz="-1.23620882350184E-08 -0.000272146436218233 -0.0237372832197686"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
@@ -3963,20 +3503,6 @@
   </joint>
   <link
       name="right_hand_index_tip">
-    <inertial>
-      <origin
-          xyz="-1.38777878078145E-17 8.67361737988404E-19 -2.77555756156289E-17"
-      />
-      <mass
-          value="0.0"/>
-      <inertia
-          ixx="0.0"
-          ixy="0.0"
-          ixz="0.0"
-          iyy="0.0"
-          iyz="0.0"
-          izz="0.0"/>
-    </inertial>
     <visual>
 
       <geometry>
