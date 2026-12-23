@@ -34,16 +34,6 @@
         <child link="right_gripper_base"/>
         <origin rpy="0 0 ${PI/2}"/>
       </joint>
-      <link name="left_eef"/>
-      <link name="right_eef"/>
-      <joint name="left_eef_fix" type="fixed">
-        <parent link="left_gripper_center"/>
-        <child link="left_eef"/>
-      </joint>
-      <joint name="right_eef_fix" type="fixed">
-        <parent link="right_gripper_center"/>
-        <child link="right_eef"/>
-      </joint>
     </xacro:if>
 
     <xacro:if value="${gripper_type_norm == 'EG2-4C2'}">

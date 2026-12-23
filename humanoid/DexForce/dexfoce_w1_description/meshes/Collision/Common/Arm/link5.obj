@@ -1,6 +1,5 @@
 # Blender 4.3.2
 # www.blender.org
-mtllib arml5.mtl
 o geometry_0
 v -0.041009 0.061000 -0.000346
 v -0.040864 0.052893 -0.003352
