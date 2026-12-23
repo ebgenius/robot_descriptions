@@ -14,7 +14,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/body/torso.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/body/torso.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -51,7 +51,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/body/head_yaw.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/body/head_yaw.glb"/>
 				</geometry>
 			</visual>
 		</link>
@@ -72,7 +72,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/body/head_pitch.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/body/head_pitch.glb"/>
 				</geometry>
 			</visual>
 			<collision>

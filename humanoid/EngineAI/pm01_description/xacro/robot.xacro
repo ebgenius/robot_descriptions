@@ -13,7 +13,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/base.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/base.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -30,7 +30,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/hip_pitch.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/hip_pitch.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -54,7 +54,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/hip_roll.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/hip_roll.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -78,7 +78,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/hip_yaw.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/hip_yaw.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -102,7 +102,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/knee_pitch.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/knee_pitch.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -126,7 +126,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/ankle_pitch.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/ankle_pitch.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -151,7 +151,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/ankle_roll.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/ankle_roll.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -192,7 +192,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/hip_pitch.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/hip_pitch.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -216,7 +216,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/hip_roll.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/hip_roll.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -240,7 +240,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/hip_yaw.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/hip_yaw.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -264,7 +264,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/knee_pitch.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/knee_pitch.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -288,7 +288,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/ankle_pitch.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/ankle_pitch.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -312,7 +312,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/ankle_roll.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/ankle_roll.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -337,7 +337,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/torso.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/torso.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -378,7 +378,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/shoulder_pitch.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/shoulder_pitch.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -402,7 +402,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/shoulder_roll.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/shoulder_roll.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -426,7 +426,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/shoulder_yaw.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/shoulder_yaw.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -450,7 +450,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/elbow_pitch.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/elbow_pitch.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -474,7 +474,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/elbow_yaw.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/elbow_yaw.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -515,7 +515,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/shoulder_pitch.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/shoulder_pitch.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -539,7 +539,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/shoulder_roll.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/shoulder_roll.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -563,7 +563,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/shoulder_yaw.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/shoulder_yaw.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -587,7 +587,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/elbow_pitch.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/elbow_pitch.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -611,7 +611,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/elbow_yaw.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find pm01_description)/meshes/elbow_yaw.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>
@@ -652,7 +652,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find pm01_description)/meshes/head.obj"/>
+        <mesh filename="file://$(find pm01_description)/meshes/head.glb"/>
       </geometry>
     </visual>
     <collision>

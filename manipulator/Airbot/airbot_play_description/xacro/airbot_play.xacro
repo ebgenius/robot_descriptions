@@ -12,7 +12,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/arm_base.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/arm_base.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -30,7 +30,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link1.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link1.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -57,7 +57,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link2.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link2.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -93,7 +93,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link3.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link3.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -129,7 +129,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link4.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link4.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -155,7 +155,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link5.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link5.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -181,7 +181,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link6.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/link6.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -228,7 +228,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/gripper.obj" scale="1 -1 1"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/gripper.glb" scale="1 -1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -255,7 +255,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find airbot_play_description)/meshes/visual/gripper.obj"/>
+					<mesh filename="file://$(find airbot_play_description)/meshes/visual/gripper.glb"/>
 				</geometry>
 			</visual>
 			<collision>

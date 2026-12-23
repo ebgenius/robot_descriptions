@@ -17,7 +17,7 @@
 		</inertial>
 		<visual>
 			<geometry>
-				<mesh filename="file://$(find agibot_a2_description)/meshes/body/visual/body.obj"/>
+				<mesh filename="file://$(find agibot_a2_description)/meshes/body/visual/body.glb"/>
 			</geometry>
 		</visual>
 		<collision>
@@ -53,7 +53,7 @@
 		</inertial>
 		<visual>
 			<geometry>
-				<mesh filename="file://$(find agibot_a2_description)/meshes/body/visual/head1.obj"/>
+				<mesh filename="file://$(find agibot_a2_description)/meshes/body/visual/head1.glb"/>
 			</geometry>
 		</visual>
 		<collision>
@@ -79,7 +79,7 @@
 		</inertial>
 		<visual>
 			<geometry>
-				<mesh filename="file://$(find agibot_a2_description)/meshes/body/visual/head2.obj"/>
+				<mesh filename="file://$(find agibot_a2_description)/meshes/body/visual/head2.glb"/>
 			</geometry>
 		</visual>
 		<collision>

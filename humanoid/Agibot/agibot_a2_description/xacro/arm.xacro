@@ -28,7 +28,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link1.obj" scale="1 1 ${dir}"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link1.glb" scale="1 1 ${dir}"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -56,7 +56,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link2.obj" scale="1 ${dir} 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link2.glb" scale="1 ${dir} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -84,7 +84,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link3.obj" scale="1 1 ${dir}"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link3.glb" scale="1 1 ${dir}"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -112,7 +112,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link4.obj" scale="1 ${dir} 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link4.glb" scale="1 ${dir} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -139,7 +139,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link5.obj" scale="1 1 ${dir}"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link5.glb" scale="1 1 ${dir}"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -166,7 +166,7 @@
 			</inertial>
 			<visual name="">
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link6.obj"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link6.glb"/>
 				</geometry>
 			</visual>
 		</link>
@@ -189,7 +189,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link7.obj" scale="${dir} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/arm/visual/link7.glb" scale="${dir} 1 1"/>
 				</geometry>
 			</visual>
 		</link>

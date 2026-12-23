@@ -11,7 +11,7 @@
 		</inertial>
 		<visual>
 			<geometry>
-				<mesh filename="file://$(find dobot_atom_description)/meshes/body/pelvis.obj"/>
+				<mesh filename="file://$(find dobot_atom_description)/meshes/body/pelvis.glb"/>
 			</geometry>
 		</visual>
 	</link>
