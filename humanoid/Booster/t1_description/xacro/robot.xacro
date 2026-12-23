@@ -29,7 +29,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Trunk.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Trunk.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -53,7 +53,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/H1.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/H1.glb"/>
       </geometry>
     </visual>
   </link>
@@ -78,7 +78,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/H2.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/H2.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -109,7 +109,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/AL1.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/AL1.glb"/>
       </geometry>
     </visual>
   </link>
@@ -134,7 +134,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/AL2.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/AL2.glb"/>
       </geometry>
     </visual>
   </link>
@@ -159,7 +159,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/AL3.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/AL3.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -190,7 +190,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Left_hand.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Left_hand.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -221,7 +221,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/AR1.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/AR1.glb"/>
       </geometry>
     </visual>
   </link>
@@ -246,7 +246,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/AR2.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/AR2.glb"/>
       </geometry>
     </visual>
   </link>
@@ -271,7 +271,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/AR3.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/AR3.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -302,7 +302,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Right_hand.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Right_hand.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -333,7 +333,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Waist.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Waist.glb"/>
       </geometry>
     </visual>
   </link>
@@ -358,7 +358,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Hip_pitch_left.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Hip_pitch_left.glb"/>
       </geometry>
     </visual>
   </link>
@@ -383,7 +383,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Hip_roll_left.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Hip_roll_left.glb"/>
       </geometry>
     </visual>
   </link>
@@ -408,7 +408,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Hip_yaw.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Hip_yaw.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -439,7 +439,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Shank_left.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Shank_left.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -470,7 +470,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Ankle_cross_left.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Ankle_cross_left.glb"/>
       </geometry>
     </visual>
   </link>
@@ -495,7 +495,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Foot_link.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Foot_link.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -526,7 +526,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Hip_pitch_right.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Hip_pitch_right.glb"/>
       </geometry>
     </visual>
   </link>
@@ -551,7 +551,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Hip_roll_right.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Hip_roll_right.glb"/>
       </geometry>
     </visual>
   </link>
@@ -576,7 +576,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Hip_yaw.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Hip_yaw.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -607,7 +607,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Shank_right.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Shank_right.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -638,7 +638,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Ankle_cross_right.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Ankle_cross_right.glb"/>
       </geometry>
     </visual>
   </link>
@@ -663,7 +663,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find t1_description)/meshes/Foot_link.obj"/>
+        <mesh filename="file://$(find t1_description)/meshes/Foot_link.glb"/>
       </geometry>
     </visual>
     <collision>

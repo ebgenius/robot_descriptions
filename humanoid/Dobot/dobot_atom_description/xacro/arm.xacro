@@ -13,7 +13,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link1.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link1.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
@@ -35,7 +35,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link2.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link2.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			
@@ -59,7 +59,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link3.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link3.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -88,7 +88,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link4.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link4.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -116,7 +116,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link5.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link5.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -146,7 +146,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link6.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link6.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -174,7 +174,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link7.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/arm/link7.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>

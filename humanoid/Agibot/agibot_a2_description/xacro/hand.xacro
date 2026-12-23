@@ -29,7 +29,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/paw.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/paw.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -50,7 +50,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_swing.obj"
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_swing.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -80,7 +80,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_1.obj"
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_1.glb"
 								scale="1 1 ${direction}"/>
 				</geometry>
 			</visual>
@@ -110,7 +110,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_2.obj"
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_2.glb"
 								scale="1 1 ${direction}"/>
 				</geometry>
 			</visual>
@@ -141,7 +141,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_3.obj"
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/thumb_3.glb"
 								scale="1 1 ${direction}"/>
 				</geometry>
 			</visual>
@@ -172,7 +172,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -200,7 +200,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_2.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_2.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -229,7 +229,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -257,7 +257,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/middle_2.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/middle_2.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -286,7 +286,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -314,7 +314,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/middle_2.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/middle_2.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -343,7 +343,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/index_1.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -371,7 +371,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/pinky_2.obj" scale="${direction} 1 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/hand/visual/pinky_2.glb" scale="${direction} 1 1"/>
 				</geometry>
 			</visual>
 			<collision>

@@ -15,7 +15,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/base_link.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/base_link.glb" />
       </geometry>
     </visual>
     <collision>
@@ -40,7 +40,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_01.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_01.glb" />
       </geometry>
     </visual>
   </link>
@@ -67,7 +67,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_02.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_02.glb" />
       </geometry>
     </visual>
   </link>
@@ -93,7 +93,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_03.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_03.glb" />
       </geometry>
     </visual>
     <collision>
@@ -126,7 +126,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_04.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_04.glb" />
       </geometry>
     </visual>
     <collision>
@@ -159,7 +159,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_05.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_05.glb" />
       </geometry>
     </visual>
   </link>
@@ -186,7 +186,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_06.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_06.glb" />
       </geometry>
     </visual>
     <collision>
@@ -219,7 +219,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_01.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_01.glb" />
       </geometry>
     </visual>
   </link>
@@ -246,7 +246,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_02.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_02.glb" />
       </geometry>
     </visual>
   </link>
@@ -272,7 +272,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_03.obj" scale="1 -1 1" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_03.glb" scale="1 -1 1" />
       </geometry>
     </visual>
     <collision>
@@ -305,7 +305,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_04.obj" scale="1 -1 1" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_04.glb" scale="1 -1 1" />
       </geometry>
     </visual>
     <collision>
@@ -338,7 +338,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_05.obj" />
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_05.glb" />
       </geometry>
     </visual>
   </link>
@@ -365,7 +365,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find sa01_description)/meshes/leg_link_06.obj" scale="1 -1 1"/>
+        <mesh filename="file://$(find sa01_description)/meshes/leg_link_06.glb" scale="1 -1 1"/>
       </geometry>
     </visual>
     <collision>

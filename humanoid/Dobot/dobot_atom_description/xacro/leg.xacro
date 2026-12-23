@@ -14,7 +14,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link1.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link1.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
@@ -36,7 +36,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link2.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link2.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
@@ -60,7 +60,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link3.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link3.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -88,7 +88,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link4.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link4.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -116,7 +116,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link5.obj"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link5.glb"/>
 				</geometry>
 			</visual>
 		</link>
@@ -138,7 +138,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link6.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find dobot_atom_description)/meshes/leg/link6.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>

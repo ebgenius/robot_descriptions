@@ -38,7 +38,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/base_link.obj"/>
+        <mesh filename="file://$(find xbot_description)/meshes/base_link.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -63,7 +63,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/neck_base_link.STL"/>
+        <mesh filename="file://$(find xbot_description)/meshes/neck_base_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -92,7 +92,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/neck_yaw_link.STL"/>
+        <mesh filename="file://$(find xbot_description)/meshes/neck_yaw_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -122,7 +122,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/head.obj"/>
+        <mesh filename="file://$(find xbot_description)/meshes/head.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -153,7 +153,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/d455.obj"/>
+        <mesh filename="file://$(find xbot_description)/meshes/d455.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -182,7 +182,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/left_arm_base_link.STL"/>
+        <mesh filename="file://$(find xbot_description)/meshes/left_arm_base_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -211,7 +211,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/left_shoulder_pitch_link.STL"/>
+        <mesh filename="file://$(find xbot_description)/meshes/left_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -258,7 +258,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_shoulder_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_shoulder_roll_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -309,7 +309,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_arm_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_arm_yaw_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -360,7 +360,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_elbow_pitch_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_elbow_pitch_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -411,7 +411,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_elbow_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_elbow_yaw_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -462,7 +462,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_wrist_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_wrist_roll_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -513,7 +513,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_wrist_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_wrist_yaw_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -558,7 +558,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_arm_base_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_arm_base_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -603,7 +603,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_shoulder_pitch_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_shoulder_pitch_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -654,7 +654,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_shoulder_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_shoulder_roll_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -705,7 +705,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_arm_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_arm_yaw_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -756,7 +756,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_elbow_pitch_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_elbow_pitch_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -807,7 +807,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_elbow_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_elbow_yaw_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -858,7 +858,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_wrist_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_wrist_roll_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -909,7 +909,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_wrist_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_wrist_yaw_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -953,7 +953,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/waist_yaw_link.STL"/>
+        <mesh filename="file://$(find xbot_description)/meshes/waist_yaw_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -989,7 +989,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/waist_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/waist_roll_link.glb"/>
       </geometry>
       <material
           name="dark"/>
@@ -1036,7 +1036,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_leg_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_leg_roll_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -1079,7 +1079,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_leg_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_leg_yaw_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -1121,7 +1121,7 @@
     <visual>
 
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/left_leg_pitch_link.obj"/>
+        <mesh filename="file://$(find xbot_description)/meshes/left_leg_pitch_link.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -1170,7 +1170,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_knee_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_knee_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1221,7 +1221,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1267,7 +1267,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_ankle_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_ankle_roll_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1320,7 +1320,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_foot_ee_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_foot_ee_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1358,7 +1358,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_motor1_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_motor1_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1402,7 +1402,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_linkage1_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_linkage1_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1446,7 +1446,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_motor2_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_motor2_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1490,7 +1490,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_linkage2_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_ankle_pitch_linkage2_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1534,7 +1534,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_knee_motor_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_knee_motor_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1578,7 +1578,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_knee_linkage_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_knee_linkage_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1624,7 +1624,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_leg_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_leg_roll_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -1668,7 +1668,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_leg_yaw_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_leg_yaw_link.glb"/>
       </geometry>
       <material name="dark"/>
     </visual>
@@ -1710,7 +1710,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="file://$(find xbot_description)/meshes/right_leg_pitch_link.obj"/>
+        <mesh filename="file://$(find xbot_description)/meshes/right_leg_pitch_link.glb"/>
       </geometry>
     </visual>
     <collision>
@@ -1758,7 +1758,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_knee_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_knee_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1809,7 +1809,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_link.glb"/>
       </geometry>
       <material
           name="">
@@ -1859,7 +1859,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_ankle_roll_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_ankle_roll_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1912,7 +1912,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_foot_ee_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_foot_ee_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1950,7 +1950,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_motor1_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_motor1_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -1994,7 +1994,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_linkage1_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_linkage1_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -2038,7 +2038,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_motor2_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_motor2_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -2082,7 +2082,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_linkage2_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_ankle_pitch_linkage2_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -2126,7 +2126,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_knee_motor_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_knee_motor_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -2179,7 +2179,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_knee_linkage_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_knee_linkage_link.glb"/>
       </geometry>
       <material name="silver"/>
     </visual>
@@ -2234,7 +2234,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_link.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2277,7 +2277,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_thumb_bend_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_thumb_bend_link.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2330,7 +2330,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_thumb_rota_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_thumb_rota_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2383,7 +2383,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_thumb_rota_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_thumb_rota_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2436,7 +2436,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_thumb_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_thumb_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2481,7 +2481,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_index_rota_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_index_rota_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2534,7 +2534,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_index_rota_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_index_rota_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2587,7 +2587,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_index_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_index_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2632,7 +2632,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_mid_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_mid_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2685,7 +2685,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_mid_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_mid_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2736,7 +2736,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_mid_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_mid_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2781,7 +2781,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_ring_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_ring_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2834,7 +2834,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_ring_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_ring_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2887,7 +2887,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_ring_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_ring_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2932,7 +2932,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_pinky_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_pinky_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -2985,7 +2985,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_pinky_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_pinky_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3038,7 +3038,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_pinky_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_pinky_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3083,7 +3083,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/left_hand_ee_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/left_hand_ee_link.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3130,7 +3130,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_link.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3173,7 +3173,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_thumb_bend_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_thumb_bend_link.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3226,7 +3226,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_thumb_rota_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_thumb_rota_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3279,7 +3279,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_thumb_rota_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_thumb_rota_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3332,7 +3332,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_thumb_rota_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_thumb_rota_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3377,7 +3377,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_mid_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_mid_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3430,7 +3430,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_mid_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_mid_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3483,7 +3483,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_mid_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_mid_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3528,7 +3528,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_ring_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_ring_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3581,7 +3581,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_ring_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_ring_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3634,7 +3634,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_ring_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_ring_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3679,7 +3679,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_pinky_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_pinky_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3732,7 +3732,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_pinky_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_pinky_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3785,7 +3785,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_pinky_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_pinky_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3830,7 +3830,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_ee_link.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_ee_link.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3875,7 +3875,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_index_rota_link1.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_index_rota_link1.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3928,7 +3928,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_index_rota_link2.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_index_rota_link2.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>
@@ -3981,7 +3981,7 @@
 
       <geometry>
         <mesh
-            filename="file://$(find xbot_description)/meshes/right_hand_index_tip.STL"/>
+            filename="file://$(find xbot_description)/meshes/right_hand_index_tip.glb"/>
       </geometry>
       <material name="light-grey"/>
     </visual>

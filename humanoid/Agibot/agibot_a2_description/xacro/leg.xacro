@@ -20,7 +20,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/hip_roll.obj"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/hip_roll.glb"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -47,7 +47,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/hip_yaw.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/hip_yaw.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -74,7 +74,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/hip_pitch.obj" scale="1 1 ${direction}"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/hip_pitch.glb" scale="1 1 ${direction}"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -101,7 +101,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/tarsus.obj" scale="1 1 ${direction}"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/tarsus.glb" scale="1 1 ${direction}"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -127,7 +127,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/toe_pitch.obj"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/toe_pitch.glb"/>
 				</geometry>
 			</visual>
 		</link>
@@ -149,7 +149,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/toe_roll.obj"/>
+					<mesh filename="file://$(find agibot_a2_description)/meshes/leg/visual/toe_roll.glb"/>
 				</geometry>
 			</visual>
 			<collision>
